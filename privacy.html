@@ -3,38 +3,53 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy policy – Core</title>
+<title>Privacy policy – ksinghj apps</title>
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<p><a href="/">← Core</a></p>
+<p><a href="/">← ksinghj apps</a></p>
 <h1>Privacy policy</h1>
 <p class="muted">Last updated 3 December 2026</p>
 
-<p>Core is a private, invite-only set of personal apps. This policy explains what data it uses and how it is protected.</p>
+<p>This policy covers every app listed on <a href="/">ksinghj.github.io</a> (“the apps”). The apps are personal projects, are invite-only, and are not commercial products. Some apps use only some of the data described below; the table at the end shows which.</p>
 
-<h2>What we collect</h2>
+<h2>What the apps may collect</h2>
 <ul>
-<li><strong>Sign-in:</strong> when you sign in with Apple or Google, we receive your name, email address and an account identifier. We use these only to sign you in.</li>
-<li><strong>Apple Health (optional):</strong> if you use the Health Sync app, the health data you allow it to read (for example nutrition, energy and sleep) is copied to your account.</li>
-<li><strong>Google Calendar (optional):</strong> if you connect it, we read your calendar events and may create or update events you ask for.</li>
-<li><strong>Gmail (optional, read-only):</strong> if you connect it, we read message details (sender, subject, date and labels) for messages in your inbox and in the labels you choose, and extract booking details (such as flights, hotels and reservations) from those labelled messages. We do not store email bodies, and we never send, delete or change your email.</li>
+<li><strong>Sign-in:</strong> if you sign in with Apple, Google or email, the app receives your name, email address and an account identifier. These are used only to sign you in.</li>
+<li><strong>Data you choose to connect:</strong> some apps can read data from services you connect, such as Apple Health, Google Calendar or Gmail. An app only reads what you allow on the permission screen, and only for the features that need it. Where an app reads email, it is read-only, and the app never sends, deletes or changes your email.</li>
+<li><strong>Data you enter:</strong> anything you type into an app, such as goals or notes.</li>
 </ul>
+<p>The apps do not use advertising or third-party tracking.</p>
 
 <h2>How it is used</h2>
-<p>Your data is used only to show it back to you: daily and weekly summaries, goal progress, and checking that your bookings appear in your calendar. If you ask, an AI assistant you connect (such as Claude) can read your own data to answer your questions.</p>
+<p>Your data is used only to provide the app's features back to you, such as summaries, charts and reminders. If you connect an AI assistant (such as Claude) to your account, it can read your own data to answer your questions.</p>
 
 <h2>Who can see it</h2>
-<p>Only you. Every record is tied to your account, and the database enforces that each person can only read their own data. If you choose to share something with another user (for example daily calorie totals), only that item is shared, and you can stop sharing at any time.</p>
-<p>We do not sell your data, use it for advertising, or share it with anyone else.</p>
+<p>Only you. Every record is tied to your account, and the database enforces that each person can only read their own data. If an app lets you share something with another user (for example daily calorie totals), only that item is shared, and you can stop sharing at any time.</p>
+<p>Your data is never sold, used for advertising, or shared with anyone else, except service providers needed to run the apps (listed below) or where required by law.</p>
 
 <h2>Google user data</h2>
-<p>Core's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google data is not used to train AI models, and humans do not read it unless you ask for help with your own account or it is required by law.</p>
+<p>The apps' use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google user data is not used to develop, improve or train generalised AI or machine-learning models, and is not read by humans unless you ask for help with your own account, it is needed for security, or it is required by law.</p>
 
 <h2>Storage and security</h2>
-<p>Data is stored in a Supabase database hosted in London, UK, and is encrypted in transit and at rest. Google access tokens are kept in an encrypted vault and are only used by the server to sync your data.</p>
+<p>Data is stored with <a href="https://supabase.com">Supabase</a> in London, UK, encrypted in transit and at rest. Access tokens for connected services are kept in an encrypted vault and are used only by the server. Apps may be hosted by providers such as Vercel or Apple (TestFlight / App Store).</p>
 
 <h2>Deleting your data</h2>
-<p>You can disconnect Google at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, and Apple at Settings → Apple Account → Sign-In &amp; Security. To delete your account and all of its data, contact the person who invited you, or open an issue at <a href="https://github.com/ksinghj">github.com/ksinghj</a>. Deletion is permanent.</p>
+<p>You can disconnect Google at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, and Apple at Settings → Apple Account → Sign-In &amp; Security. To delete your account and all of its data, ask the person who invited you, or contact <a href="https://github.com/ksinghj">ksinghj on GitHub</a>. Deletion is permanent.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the date at the top will be updated.</p>
+
+<h2>Which app uses what</h2>
+<!-- Add a row for each new app. -->
+<table>
+<thead><tr><th>App</th><th>Sign-in</th><th>Connected data</th></tr></thead>
+<tbody>
+<tr><td>Core</td><td>Apple, Google</td><td>Shared database for the apps below</td></tr>
+<tr><td>Health Sync</td><td>Apple</td><td>Apple Health (the types you allow)</td></tr>
+<tr><td>Calories</td><td>Apple, Google</td><td>Nutrition totals from Health Sync</td></tr>
+<tr><td>LifeOS</td><td>Apple, Google</td><td>Google Calendar; Gmail (read-only: sender, subject, date, labels and booking details, never full email bodies)</td></tr>
+</tbody>
+</table>
 </body>
 </html>
